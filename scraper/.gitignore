@@ -1,0 +1,8 @@
+cache/
+output/*.json
+!output/sample-*.json
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
